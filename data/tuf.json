@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#959",
-  "title": "Largest rectangle in a histogram",
-  "slug": "largest-rectangle-in-a-histogram",
-  "difficulty": "Pro",
-  "difficultyClass": "hard",
-  "url": "https://takeuforward.org/practice/dsa/largest-rectangle-in-a-histogram",
-  "date": "2026-11-28",
+  "id": "#131",
+  "title": "Maximum Depth in BT",
+  "slug": "maximum-depth-in-bt",
+  "difficulty": "Core",
+  "difficultyClass": "medium",
+  "url": "https://takeuforward.org/practice/dsa/maximum-depth-in-bt",
+  "date": "2026-11-29",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-11-28 13:17 UTC"
+  "syncedAt": "2026-11-28 21:05 UTC"
 }

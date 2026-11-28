@@ -1,16 +1,16 @@
 {
   "platform": "gfg",
-  "id": "2252",
-  "title": "Path Exists Between Two Vertices",
+  "id": "2253",
+  "title": "Minimum Edges Between Two Vertices",
   "slug": "1",
   "difficulty": "Easy",
   "difficultyClass": "easy",
-  "url": "https://www.geeksforgeeks.org/problems/path-exists/1",
-  "date": "2026-11-28",
+  "url": "https://www.geeksforgeeks.org/problems/minimum-number-of-edges-between-two-vertices/1",
+  "date": "2026-11-29",
   "tags": [
-    "BFS",
     "Graph",
-    "DFS"
+    "DFS",
+    "BFS"
   ],
-  "syncedAt": "2026-11-28 13:17 UTC"
+  "syncedAt": "2026-11-28 21:05 UTC"
 }
