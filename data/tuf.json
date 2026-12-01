@@ -1,16 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#508",
-  "title": "Shortest path in undirected graph with unit weights",
-  "slug": "shortest-path-in-undirected-graph-with-unit-weights",
-  "difficulty": "Core",
-  "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/shortest-path-in-undirected-graph-with-unit-weights",
-  "date": "2026-12-01",
+  "id": "#874",
+  "title": "Word Search",
+  "slug": "word-search",
+  "difficulty": "Pro",
+  "difficultyClass": "hard",
+  "url": "https://takeuforward.org/practice/dsa/word-search",
+  "date": "2026-12-02",
   "tags": [
     "DSA",
-    "Graph",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-01 16:40 UTC"
+  "syncedAt": "2026-12-01 21:36 UTC"
 }

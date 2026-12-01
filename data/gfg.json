@@ -1,16 +1,16 @@
 {
   "platform": "gfg",
-  "id": "2255",
-  "title": "Undirected Graph Cycle",
+  "id": "2256",
+  "title": "Bipartite Graph",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1",
-  "date": "2026-12-01",
+  "url": "https://www.geeksforgeeks.org/problems/bipartite-graph/1",
+  "date": "2026-12-02",
   "tags": [
     "DFS",
     "Graph",
-    "union-find"
+    "BFS"
   ],
-  "syncedAt": "2026-12-01 16:40 UTC"
+  "syncedAt": "2026-12-01 21:36 UTC"
 }
