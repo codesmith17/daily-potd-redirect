@@ -1,15 +1,16 @@
 {
   "platform": "tuf",
-  "id": "#534",
-  "title": "Number of islands",
-  "slug": "number-of-islands",
+  "id": "#508",
+  "title": "Shortest path in undirected graph with unit weights",
+  "slug": "shortest-path-in-undirected-graph-with-unit-weights",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/number-of-islands",
-  "date": "2026-11-30",
+  "url": "https://takeuforward.org/practice/dsa/shortest-path-in-undirected-graph-with-unit-weights",
+  "date": "2026-12-01",
   "tags": [
     "DSA",
+    "Graph",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-11-30 11:54 UTC"
+  "syncedAt": "2026-12-01 02:41 UTC"
 }
