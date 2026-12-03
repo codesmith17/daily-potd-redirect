@@ -1,15 +1,16 @@
 {
   "platform": "tuf",
-  "id": "#864",
-  "title": "Combination Sum",
-  "slug": "combination-sum",
-  "difficulty": "Core",
-  "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/combination-sum",
-  "date": "2026-12-03",
+  "id": "#448",
+  "title": "Find Middle of Linked List",
+  "slug": "find-middle-of-linked-list",
+  "difficulty": "Basic",
+  "difficultyClass": "easy",
+  "url": "https://takeuforward.org/practice/dsa/find-middle-of-linked-list",
+  "date": "2026-12-04",
   "tags": [
     "DSA",
+    "Linked List",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-02 22:05 UTC"
+  "syncedAt": "2026-12-03 19:43 UTC"
 }

@@ -1,14 +1,14 @@
 {
   "platform": "gfg",
-  "id": "2257",
-  "title": "M-Coloring Problem",
+  "id": "2258",
+  "title": "Directed Graph Cycle",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1",
-  "date": "2026-12-03",
+  "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1",
+  "date": "2026-12-04",
   "tags": [
-    "Backtracking"
+    "Graph"
   ],
-  "syncedAt": "2026-12-02 22:05 UTC"
+  "syncedAt": "2026-12-03 19:43 UTC"
 }
