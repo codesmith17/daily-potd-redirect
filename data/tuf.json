@@ -1,16 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#448",
-  "title": "Find Middle of Linked List",
-  "slug": "find-middle-of-linked-list",
-  "difficulty": "Basic",
-  "difficultyClass": "easy",
-  "url": "https://takeuforward.org/practice/dsa/find-middle-of-linked-list",
-  "date": "2026-12-04",
+  "id": "#614",
+  "title": "Reverse LL in group of given size K",
+  "slug": "reverse-ll-in-group-of-given-size-k",
+  "difficulty": "Pro",
+  "difficultyClass": "hard",
+  "url": "https://takeuforward.org/practice/dsa/reverse-ll-in-group-of-given-size-k",
+  "date": "2026-12-05",
   "tags": [
     "DSA",
-    "Linked List",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-04 10:21 UTC"
+  "syncedAt": "2026-12-04 19:18 UTC"
 }

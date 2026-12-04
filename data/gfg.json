@@ -1,14 +1,14 @@
 {
   "platform": "gfg",
-  "id": "2258",
-  "title": "Directed Graph Cycle",
+  "id": "2259",
+  "title": "Count Strongly Connected Components",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1",
-  "date": "2026-12-04",
+  "url": "https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1",
+  "date": "2026-12-05",
   "tags": [
     "Graph"
   ],
-  "syncedAt": "2026-12-04 10:21 UTC"
+  "syncedAt": "2026-12-04 19:18 UTC"
 }
