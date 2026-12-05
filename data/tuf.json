@@ -1,15 +1,16 @@
 {
   "platform": "tuf",
-  "id": "#614",
-  "title": "Reverse LL in group of given size K",
-  "slug": "reverse-ll-in-group-of-given-size-k",
+  "id": "#578",
+  "title": "K-th Largest element in an array",
+  "slug": "k-th-largest-element-in-an-array",
   "difficulty": "Pro",
   "difficultyClass": "hard",
-  "url": "https://takeuforward.org/practice/dsa/reverse-ll-in-group-of-given-size-k",
-  "date": "2026-12-05",
+  "url": "https://takeuforward.org/practice/dsa/k-th-largest-element-in-an-array",
+  "date": "2026-12-06",
   "tags": [
     "DSA",
+    "Array",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-05 10:55 UTC"
+  "syncedAt": "2026-12-05 19:24 UTC"
 }

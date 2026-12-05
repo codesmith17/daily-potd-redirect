@@ -1,14 +1,17 @@
 {
   "platform": "gfg",
-  "id": "2259",
-  "title": "Count Strongly Connected Components",
+  "id": "2260",
+  "title": "Ancestor Nodes in DAG",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1",
-  "date": "2026-12-05",
+  "url": "https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1",
+  "date": "2026-12-06",
   "tags": [
-    "Graph"
+    "Graph",
+    "DFS",
+    "Topological Sort",
+    "BFS"
   ],
-  "syncedAt": "2026-12-05 10:55 UTC"
+  "syncedAt": "2026-12-05 19:24 UTC"
 }
