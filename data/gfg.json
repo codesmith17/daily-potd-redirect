@@ -1,17 +1,17 @@
 {
   "platform": "gfg",
-  "id": "2260",
-  "title": "Ancestor Nodes in DAG",
+  "id": "2261",
+  "title": "Shortest Path with at most k Nodes",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1",
-  "date": "2026-12-06",
+  "url": "https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1",
+  "date": "2026-12-07",
   "tags": [
     "Graph",
-    "DFS",
-    "Topological Sort",
-    "BFS"
+    "Shortest Path",
+    "BFS",
+    "Queue"
   ],
-  "syncedAt": "2026-12-06 10:36 UTC"
+  "syncedAt": "2026-12-06 19:23 UTC"
 }

@@ -1,16 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#578",
-  "title": "K-th Largest element in an array",
-  "slug": "k-th-largest-element-in-an-array",
+  "id": "#569",
+  "title": "Merge K sorted Lists",
+  "slug": "merge-k-sorted-lists",
   "difficulty": "Pro",
   "difficultyClass": "hard",
-  "url": "https://takeuforward.org/practice/dsa/k-th-largest-element-in-an-array",
-  "date": "2026-12-06",
+  "url": "https://takeuforward.org/practice/dsa/merge-k-sorted-lists",
+  "date": "2026-12-07",
   "tags": [
     "DSA",
-    "Array",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-06 10:36 UTC"
+  "syncedAt": "2026-12-06 19:23 UTC"
 }
