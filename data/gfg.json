@@ -1,17 +1,15 @@
 {
   "platform": "gfg",
-  "id": "2261",
-  "title": "Shortest Path with at most k Nodes",
+  "id": "2262",
+  "title": "Minimum Spanning Tree",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1",
-  "date": "2026-12-07",
+  "url": "https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1",
+  "date": "2026-12-08",
   "tags": [
-    "Graph",
-    "Shortest Path",
-    "BFS",
-    "Queue"
+    "Greedy",
+    "Graph"
   ],
-  "syncedAt": "2026-12-07 11:47 UTC"
+  "syncedAt": "2026-12-08 02:21 UTC"
 }

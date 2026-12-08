@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#569",
-  "title": "Merge K sorted Lists",
-  "slug": "merge-k-sorted-lists",
+  "id": "#566",
+  "title": "Find Median from Data Stream",
+  "slug": "find-median-from-data-stream",
   "difficulty": "Pro",
   "difficultyClass": "hard",
-  "url": "https://takeuforward.org/practice/dsa/merge-k-sorted-lists",
-  "date": "2026-12-07",
+  "url": "https://takeuforward.org/practice/dsa/find-median-from-data-stream",
+  "date": "2026-12-08",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-07 11:47 UTC"
+  "syncedAt": "2026-12-08 02:21 UTC"
 }
