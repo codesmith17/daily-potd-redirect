@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#566",
-  "title": "Find Median from Data Stream",
-  "slug": "find-median-from-data-stream",
-  "difficulty": "Pro",
-  "difficultyClass": "hard",
-  "url": "https://takeuforward.org/practice/dsa/find-median-from-data-stream",
-  "date": "2026-12-08",
+  "id": "#541",
+  "title": "Assign Cookies",
+  "slug": "assign-cookies",
+  "difficulty": "Core",
+  "difficultyClass": "medium",
+  "url": "https://takeuforward.org/practice/dsa/assign-cookies",
+  "date": "2026-12-09",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-08 13:29 UTC"
+  "syncedAt": "2026-12-09 00:51 UTC"
 }

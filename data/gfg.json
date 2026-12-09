@@ -1,15 +1,14 @@
 {
   "platform": "gfg",
-  "id": "2262",
-  "title": "Minimum Spanning Tree",
+  "id": "2264",
+  "title": "Minimum Weight Cycle",
   "slug": "1",
-  "difficulty": "Medium",
-  "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1",
-  "date": "2026-12-08",
+  "difficulty": "Hard",
+  "difficultyClass": "hard",
+  "url": "https://www.geeksforgeeks.org/problems/minimum-weight-cycle/1",
+  "date": "2026-12-09",
   "tags": [
-    "Greedy",
     "Graph"
   ],
-  "syncedAt": "2026-12-08 13:29 UTC"
+  "syncedAt": "2026-12-09 00:51 UTC"
 }
