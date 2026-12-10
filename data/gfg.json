@@ -1,16 +1,15 @@
 {
   "platform": "gfg",
-  "id": "2265",
-  "title": "Shortest Cycle",
+  "id": "2266",
+  "title": "Graph Diameter",
   "slug": "1",
-  "difficulty": "Hard",
-  "difficultyClass": "hard",
-  "url": "https://www.geeksforgeeks.org/problems/shortest-cycle/1",
-  "date": "2026-12-10",
+  "difficulty": "Medium",
+  "difficultyClass": "medium",
+  "url": "https://www.geeksforgeeks.org/problems/diameter-of-a-graph/1",
+  "date": "2026-12-11",
   "tags": [
     "Graph",
-    "DFS",
-    "BFS"
+    "DFS"
   ],
-  "syncedAt": "2026-12-10 14:51 UTC"
+  "syncedAt": "2026-12-10 19:54 UTC"
 }
