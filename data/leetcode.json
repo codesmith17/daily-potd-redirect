@@ -1,16 +1,15 @@
 {
   "platform": "leetcode",
-  "id": "2295",
-  "title": "Replace Elements in an Array",
-  "slug": "replace-elements-in-an-array",
+  "id": "3983",
+  "title": "Subsequence After One Replacement",
+  "slug": "subsequence-after-one-replacement",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
-  "date": "2026-12-10",
+  "url": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+  "date": "2026-12-11",
   "tags": [
-    "Array",
-    "Hash Table",
-    "Simulation"
+    "Two Pointers",
+    "String"
   ],
-  "syncedAt": "2026-12-10 19:54 UTC"
+  "syncedAt": "2026-12-11 09:24 UTC"
 }
