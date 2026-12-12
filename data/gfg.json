@@ -1,16 +1,16 @@
 {
   "platform": "gfg",
-  "id": "2267",
-  "title": "Minimum Height Roots",
+  "id": "2268",
+  "title": "Longest Cycle in Special Graph",
   "slug": "1",
-  "difficulty": "Medium",
-  "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/minimum-height-roots/1",
-  "date": "2026-12-12",
+  "difficulty": "Hard",
+  "difficultyClass": "hard",
+  "url": "https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1",
+  "date": "2026-12-13",
   "tags": [
     "Graph",
-    "Topological Sort",
+    "DFS",
     "BFS"
   ],
-  "syncedAt": "2026-12-12 15:06 UTC"
+  "syncedAt": "2026-12-12 19:55 UTC"
 }

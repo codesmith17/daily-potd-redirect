@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#287",
-  "title": "Climbing stairs",
-  "slug": "climbing-stairs",
+  "id": "#290",
+  "title": "House robber",
+  "slug": "house-robber",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/climbing-stairs",
-  "date": "2026-12-12",
+  "url": "https://takeuforward.org/practice/dsa/house-robber",
+  "date": "2026-12-13",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-12 15:06 UTC"
+  "syncedAt": "2026-12-12 19:55 UTC"
 }
