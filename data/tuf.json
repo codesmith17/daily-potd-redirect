@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#548",
-  "title": "Minimum number of platforms required for a railway",
-  "slug": "minimum-number-of-platforms-required-for-a-railway",
+  "id": "#287",
+  "title": "Climbing stairs",
+  "slug": "climbing-stairs",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/minimum-number-of-platforms-required-for-a-railway",
-  "date": "2026-12-11",
+  "url": "https://takeuforward.org/practice/dsa/climbing-stairs",
+  "date": "2026-12-12",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-11 15:49 UTC"
+  "syncedAt": "2026-12-12 04:21 UTC"
 }

@@ -1,15 +1,16 @@
 {
   "platform": "gfg",
-  "id": "2266",
-  "title": "Graph Diameter",
+  "id": "2267",
+  "title": "Minimum Height Roots",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/diameter-of-a-graph/1",
-  "date": "2026-12-11",
+  "url": "https://www.geeksforgeeks.org/problems/minimum-height-roots/1",
+  "date": "2026-12-12",
   "tags": [
     "Graph",
-    "DFS"
+    "Topological Sort",
+    "BFS"
   ],
-  "syncedAt": "2026-12-11 15:49 UTC"
+  "syncedAt": "2026-12-12 04:21 UTC"
 }

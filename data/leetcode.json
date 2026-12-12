@@ -1,15 +1,17 @@
 {
   "platform": "leetcode",
-  "id": "3983",
-  "title": "Subsequence After One Replacement",
-  "slug": "subsequence-after-one-replacement",
+  "id": "3732",
+  "title": "Maximum Product of Three Elements After One Replacement",
+  "slug": "maximum-product-of-three-elements-after-one-replacement",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://leetcode.com/problems/subsequence-after-one-replacement/",
-  "date": "2026-12-11",
+  "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+  "date": "2026-12-12",
   "tags": [
-    "Two Pointers",
-    "String"
+    "Array",
+    "Math",
+    "Greedy",
+    "Sorting"
   ],
-  "syncedAt": "2026-12-11 15:49 UTC"
+  "syncedAt": "2026-12-12 04:21 UTC"
 }
