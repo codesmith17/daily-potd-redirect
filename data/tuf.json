@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#290",
-  "title": "House robber",
-  "slug": "house-robber",
-  "difficulty": "Core",
-  "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/house-robber",
-  "date": "2026-12-13",
+  "id": "#316",
+  "title": "Coin change II",
+  "slug": "coin-change-ii",
+  "difficulty": "Pro",
+  "difficultyClass": "hard",
+  "url": "https://takeuforward.org/practice/dsa/coin-change-ii",
+  "date": "2026-12-14",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-13 13:54 UTC"
+  "syncedAt": "2026-12-14 01:08 UTC"
 }

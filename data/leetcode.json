@@ -1,14 +1,16 @@
 {
   "platform": "leetcode",
-  "id": "1844",
-  "title": "Replace All Digits with Characters",
-  "slug": "replace-all-digits-with-characters",
-  "difficulty": "Easy",
-  "difficultyClass": "easy",
-  "url": "https://leetcode.com/problems/replace-all-digits-with-characters/",
-  "date": "2026-12-13",
+  "id": "2088",
+  "title": "Count Fertile Pyramids in a Land",
+  "slug": "count-fertile-pyramids-in-a-land",
+  "difficulty": "Hard",
+  "difficultyClass": "hard",
+  "url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+  "date": "2026-12-14",
   "tags": [
-    "String"
+    "Array",
+    "Dynamic Programming",
+    "Matrix"
   ],
-  "syncedAt": "2026-12-13 13:54 UTC"
+  "syncedAt": "2026-12-14 01:08 UTC"
 }

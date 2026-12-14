@@ -1,16 +1,16 @@
 {
   "platform": "gfg",
-  "id": "2268",
-  "title": "Longest Cycle in Special Graph",
+  "id": "2269",
+  "title": "Reachable Rooms",
   "slug": "1",
   "difficulty": "Hard",
   "difficultyClass": "hard",
-  "url": "https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1",
-  "date": "2026-12-13",
+  "url": "https://www.geeksforgeeks.org/problems/kill-captain-america0228/1",
+  "date": "2026-12-14",
   "tags": [
-    "Graph",
     "DFS",
+    "Graph",
     "BFS"
   ],
-  "syncedAt": "2026-12-13 13:54 UTC"
+  "syncedAt": "2026-12-14 01:08 UTC"
 }
