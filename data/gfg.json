@@ -1,15 +1,14 @@
 {
   "platform": "gfg",
-  "id": "2271",
-  "title": "Level of Node",
+  "id": "2277",
+  "title": "Euler Circuit and Path",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1",
-  "date": "2026-12-15",
+  "url": "https://www.geeksforgeeks.org/problems/euler-circuit-and-path/1",
+  "date": "2026-12-16",
   "tags": [
-    "Graph",
-    "BFS"
+    "Graph"
   ],
-  "syncedAt": "2026-12-15 14:36 UTC"
+  "syncedAt": "2026-12-15 18:53 UTC"
 }
