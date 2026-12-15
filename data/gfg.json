@@ -1,16 +1,15 @@
 {
   "platform": "gfg",
-  "id": "2269",
-  "title": "Reachable Rooms",
+  "id": "2271",
+  "title": "Level of Node",
   "slug": "1",
-  "difficulty": "Hard",
-  "difficultyClass": "hard",
-  "url": "https://www.geeksforgeeks.org/problems/kill-captain-america0228/1",
-  "date": "2026-12-14",
+  "difficulty": "Medium",
+  "difficultyClass": "medium",
+  "url": "https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1",
+  "date": "2026-12-15",
   "tags": [
-    "DFS",
     "Graph",
     "BFS"
   ],
-  "syncedAt": "2026-12-14 15:52 UTC"
+  "syncedAt": "2026-12-15 12:51 UTC"
 }

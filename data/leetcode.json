@@ -1,16 +1,17 @@
 {
   "platform": "leetcode",
-  "id": "2088",
-  "title": "Count Fertile Pyramids in a Land",
-  "slug": "count-fertile-pyramids-in-a-land",
-  "difficulty": "Hard",
-  "difficultyClass": "hard",
-  "url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
-  "date": "2026-12-14",
+  "id": "1992",
+  "title": "Find All Groups of Farmland",
+  "slug": "find-all-groups-of-farmland",
+  "difficulty": "Medium",
+  "difficultyClass": "medium",
+  "url": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+  "date": "2026-12-15",
   "tags": [
     "Array",
-    "Dynamic Programming",
+    "Depth-First Search",
+    "Breadth-First Search",
     "Matrix"
   ],
-  "syncedAt": "2026-12-14 15:52 UTC"
+  "syncedAt": "2026-12-15 12:51 UTC"
 }

@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#316",
-  "title": "Coin change II",
-  "slug": "coin-change-ii",
-  "difficulty": "Pro",
-  "difficultyClass": "hard",
-  "url": "https://takeuforward.org/practice/dsa/coin-change-ii",
-  "date": "2026-12-14",
+  "id": "#297",
+  "title": "Grid unique paths",
+  "slug": "grid-unique-paths",
+  "difficulty": "Core",
+  "difficultyClass": "medium",
+  "url": "https://takeuforward.org/practice/dsa/grid-unique-paths",
+  "date": "2026-12-15",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-14 15:52 UTC"
+  "syncedAt": "2026-12-15 12:51 UTC"
 }
