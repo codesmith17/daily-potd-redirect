@@ -1,17 +1,15 @@
 {
   "platform": "leetcode",
-  "id": "1992",
-  "title": "Find All Groups of Farmland",
-  "slug": "find-all-groups-of-farmland",
+  "id": "3738",
+  "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+  "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://leetcode.com/problems/find-all-groups-of-farmland/",
-  "date": "2026-12-15",
+  "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+  "date": "2026-12-16",
   "tags": [
     "Array",
-    "Depth-First Search",
-    "Breadth-First Search",
-    "Matrix"
+    "Dynamic Programming"
   ],
-  "syncedAt": "2026-12-15 19:51 UTC"
+  "syncedAt": "2026-12-16 06:40 UTC"
 }
