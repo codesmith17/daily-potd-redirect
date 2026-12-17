@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#308",
-  "title": "Longest common subsequence",
-  "slug": "longest-common-subsequence",
+  "id": "#315",
+  "title": "0 and 1 Knapsack",
+  "slug": "0-and-1-knapsack",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/longest-common-subsequence",
-  "date": "2026-12-16",
+  "url": "https://takeuforward.org/practice/dsa/0-and-1-knapsack",
+  "date": "2026-12-17",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-16 18:08 UTC"
+  "syncedAt": "2026-12-17 00:22 UTC"
 }

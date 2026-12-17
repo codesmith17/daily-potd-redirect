@@ -1,14 +1,16 @@
 {
   "platform": "gfg",
-  "id": "2277",
-  "title": "Euler Circuit and Path",
+  "id": "2273",
+  "title": "Graph is Tree or Not",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/euler-circuit-and-path/1",
-  "date": "2026-12-16",
+  "url": "https://www.geeksforgeeks.org/problems/is-it-a-tree/1",
+  "date": "2026-12-17",
   "tags": [
-    "Graph"
+    "DFS",
+    "Graph",
+    "Tree"
   ],
-  "syncedAt": "2026-12-16 18:08 UTC"
+  "syncedAt": "2026-12-17 00:22 UTC"
 }
