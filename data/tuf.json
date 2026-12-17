@@ -1,15 +1,16 @@
 {
   "platform": "tuf",
-  "id": "#315",
-  "title": "0 and 1 Knapsack",
-  "slug": "0-and-1-knapsack",
+  "id": "#1027",
+  "title": "Trie Implementation and Advanced Operations",
+  "slug": "trie-implementation-and-advanced-operations",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/0-and-1-knapsack",
-  "date": "2026-12-17",
+  "url": "https://takeuforward.org/practice/dsa/trie-implementation-and-advanced-operations",
+  "date": "2026-12-18",
   "tags": [
     "DSA",
+    "Trie",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-17 13:31 UTC"
+  "syncedAt": "2026-12-17 19:08 UTC"
 }

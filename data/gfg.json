@@ -1,16 +1,14 @@
 {
   "platform": "gfg",
-  "id": "2273",
-  "title": "Graph is Tree or Not",
+  "id": "2274",
+  "title": "Shortest Path from Source to Destination",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/is-it-a-tree/1",
-  "date": "2026-12-17",
+  "url": "https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1",
+  "date": "2026-12-18",
   "tags": [
-    "DFS",
-    "Graph",
-    "Tree"
+    "Graph"
   ],
-  "syncedAt": "2026-12-17 13:31 UTC"
+  "syncedAt": "2026-12-17 19:08 UTC"
 }
