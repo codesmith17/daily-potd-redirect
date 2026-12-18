@@ -1,15 +1,17 @@
 {
   "platform": "leetcode",
-  "id": "3872",
-  "title": "Longest Arithmetic Sequence After Changing At Most One Element",
-  "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
-  "difficulty": "Medium",
-  "difficultyClass": "medium",
-  "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
-  "date": "2026-12-17",
+  "id": "3500",
+  "title": "Minimum Cost to Divide Array Into Subarrays",
+  "slug": "minimum-cost-to-divide-array-into-subarrays",
+  "difficulty": "Hard",
+  "difficultyClass": "hard",
+  "url": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+  "date": "2026-12-18",
   "tags": [
     "Array",
-    "Enumeration"
+    "Dynamic Programming",
+    "Prefix Sum",
+    "Li Chao Tree"
   ],
-  "syncedAt": "2026-12-17 22:54 UTC"
+  "syncedAt": "2026-12-18 02:30 UTC"
 }
