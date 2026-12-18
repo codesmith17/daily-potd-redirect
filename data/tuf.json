@@ -1,16 +1,16 @@
 {
   "platform": "tuf",
-  "id": "#1027",
-  "title": "Trie Implementation and Advanced Operations",
-  "slug": "trie-implementation-and-advanced-operations",
+  "id": "#770",
+  "title": "Number of Connected Components in an Undirected Graph",
+  "slug": "number-of-connected-components-in-an-undirected-graph",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/trie-implementation-and-advanced-operations",
-  "date": "2026-12-18",
+  "url": "https://takeuforward.org/practice/dsa/number-of-connected-components-in-an-undirected-graph",
+  "date": "2026-12-19",
   "tags": [
     "DSA",
-    "Trie",
+    "Graph",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-18 16:23 UTC"
+  "syncedAt": "2026-12-18 20:41 UTC"
 }

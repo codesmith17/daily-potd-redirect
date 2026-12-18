@@ -1,14 +1,15 @@
 {
   "platform": "gfg",
-  "id": "2274",
-  "title": "Shortest Path from Source to Destination",
+  "id": "2289",
+  "title": "Minimize the Heights",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1",
-  "date": "2026-12-18",
+  "url": "https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1",
+  "date": "2026-12-19",
   "tags": [
-    "Graph"
+    "Arrays",
+    "Greedy"
   ],
-  "syncedAt": "2026-12-18 16:23 UTC"
+  "syncedAt": "2026-12-18 20:41 UTC"
 }
