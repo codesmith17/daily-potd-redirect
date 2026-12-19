@@ -1,16 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#770",
-  "title": "Number of Connected Components in an Undirected Graph",
-  "slug": "number-of-connected-components-in-an-undirected-graph",
+  "id": "#511",
+  "title": "Accounts merge",
+  "slug": "accounts-merge",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/number-of-connected-components-in-an-undirected-graph",
-  "date": "2026-12-19",
+  "url": "https://takeuforward.org/practice/dsa/accounts-merge",
+  "date": "2026-12-20",
   "tags": [
     "DSA",
-    "Graph",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-19 13:24 UTC"
+  "syncedAt": "2026-12-19 18:37 UTC"
 }
