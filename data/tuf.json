@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#511",
-  "title": "Accounts merge",
-  "slug": "accounts-merge",
-  "difficulty": "Core",
-  "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/accounts-merge",
-  "date": "2026-12-20",
+  "id": "#514",
+  "title": "Number of islands II",
+  "slug": "number-of-islands-ii",
+  "difficulty": "Pro",
+  "difficultyClass": "hard",
+  "url": "https://takeuforward.org/practice/dsa/number-of-islands-ii",
+  "date": "2026-12-21",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-20 13:34 UTC"
+  "syncedAt": "2026-12-20 18:38 UTC"
 }

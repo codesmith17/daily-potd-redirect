@@ -1,15 +1,15 @@
 {
   "platform": "gfg",
-  "id": "2291",
-  "title": "Longest Common Substring",
+  "id": "2278",
+  "title": "Original Array from Prefix Sums",
   "slug": "1",
-  "difficulty": "Medium",
-  "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/longest-common-substring1452/1",
-  "date": "2026-12-20",
+  "difficulty": "Easy",
+  "difficultyClass": "easy",
+  "url": "https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1",
+  "date": "2026-12-21",
   "tags": [
-    "Strings",
-    "Dynamic Programming"
+    "Prefix Sum",
+    "Arrays"
   ],
-  "syncedAt": "2026-12-20 13:34 UTC"
+  "syncedAt": "2026-12-20 18:38 UTC"
 }
