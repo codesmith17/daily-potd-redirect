@@ -1,16 +1,16 @@
 {
   "platform": "leetcode",
-  "id": "1961",
-  "title": "Check If String Is a Prefix of Array",
-  "slug": "check-if-string-is-a-prefix-of-array",
-  "difficulty": "Easy",
-  "difficultyClass": "easy",
-  "url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
-  "date": "2026-12-19",
+  "id": "2104",
+  "title": "Sum of Subarray Ranges",
+  "slug": "sum-of-subarray-ranges",
+  "difficulty": "Medium",
+  "difficultyClass": "medium",
+  "url": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+  "date": "2026-12-20",
   "tags": [
     "Array",
-    "Two Pointers",
-    "String"
+    "Stack",
+    "Monotonic Stack"
   ],
-  "syncedAt": "2026-12-19 22:21 UTC"
+  "syncedAt": "2026-12-20 01:13 UTC"
 }
