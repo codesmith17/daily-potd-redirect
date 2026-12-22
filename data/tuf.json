@@ -1,17 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#583",
-  "title": "Implement Trie II (Prefix Tree)",
-  "slug": "implement-trie-ii-prefix-tree",
-  "difficulty": "Core",
-  "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/implement-trie-ii-prefix-tree",
-  "date": "2026-12-22",
+  "id": "#143",
+  "title": "Single Number - I",
+  "slug": "single-number---i",
+  "difficulty": "Basic",
+  "difficultyClass": "easy",
+  "url": "https://takeuforward.org/practice/dsa/single-number---i",
+  "date": "2026-12-23",
   "tags": [
     "DSA",
-    "Tree",
-    "Trie",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-22 16:59 UTC"
+  "syncedAt": "2026-12-22 22:12 UTC"
 }
