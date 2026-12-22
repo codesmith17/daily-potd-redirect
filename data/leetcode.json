@@ -1,15 +1,18 @@
 {
   "platform": "leetcode",
-  "id": "2060",
-  "title": "Check if an Original String Exists Given Two Encoded Strings",
-  "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
-  "difficulty": "Hard",
-  "difficultyClass": "hard",
-  "url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
-  "date": "2026-12-21",
+  "id": "3545",
+  "title": "Minimum Deletions for At Most K Distinct Characters",
+  "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+  "difficulty": "Easy",
+  "difficultyClass": "easy",
+  "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+  "date": "2026-12-22",
   "tags": [
+    "Hash Table",
     "String",
-    "Dynamic Programming"
+    "Greedy",
+    "Sorting",
+    "Counting"
   ],
-  "syncedAt": "2026-12-21 19:15 UTC"
+  "syncedAt": "2026-12-22 00:58 UTC"
 }
