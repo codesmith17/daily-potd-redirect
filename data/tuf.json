@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#143",
-  "title": "Single Number - I",
-  "slug": "single-number---i",
-  "difficulty": "Basic",
-  "difficultyClass": "easy",
-  "url": "https://takeuforward.org/practice/dsa/single-number---i",
-  "date": "2026-12-23",
+  "id": "#27",
+  "title": "3 Sum",
+  "slug": "3-sum",
+  "difficulty": "Core",
+  "difficultyClass": "medium",
+  "url": "https://takeuforward.org/practice/dsa/3-sum",
+  "date": "2026-12-24",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-23 17:59 UTC"
+  "syncedAt": "2026-12-23 23:16 UTC"
 }

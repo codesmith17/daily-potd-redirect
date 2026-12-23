@@ -1,17 +1,16 @@
 {
   "platform": "gfg",
-  "id": "2280",
-  "title": "Largest Permutation with Corner Insertions",
+  "id": "2281",
+  "title": "Longest Equal Subarray with K Increments",
   "slug": "1",
-  "difficulty": "Easy",
-  "difficultyClass": "easy",
-  "url": "https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1",
-  "date": "2026-12-23",
+  "difficulty": "Medium",
+  "difficultyClass": "medium",
+  "url": "https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1",
+  "date": "2026-12-24",
   "tags": [
-    "Greedy",
+    "sliding-window",
     "Deque",
-    "Arrays",
-    "Algorithms"
+    "Arrays"
   ],
-  "syncedAt": "2026-12-23 17:59 UTC"
+  "syncedAt": "2026-12-23 23:16 UTC"
 }
