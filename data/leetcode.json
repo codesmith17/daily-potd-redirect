@@ -1,16 +1,15 @@
 {
   "platform": "leetcode",
-  "id": "2262",
-  "title": "Total Appeal of A String",
-  "slug": "total-appeal-of-a-string",
-  "difficulty": "Hard",
-  "difficultyClass": "hard",
-  "url": "https://leetcode.com/problems/total-appeal-of-a-string/",
-  "date": "2026-12-23",
+  "id": "319",
+  "title": "Bulb Switcher",
+  "slug": "bulb-switcher",
+  "difficulty": "Medium",
+  "difficultyClass": "medium",
+  "url": "https://leetcode.com/problems/bulb-switcher/",
+  "date": "2026-12-24",
   "tags": [
-    "Hash Table",
-    "String",
-    "Dynamic Programming"
+    "Math",
+    "Brainteaser"
   ],
-  "syncedAt": "2026-12-23 23:41 UTC"
+  "syncedAt": "2026-12-24 03:29 UTC"
 }
