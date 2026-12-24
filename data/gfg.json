@@ -1,16 +1,18 @@
 {
   "platform": "gfg",
-  "id": "2281",
-  "title": "Longest Equal Subarray with K Increments",
+  "id": "2282",
+  "title": "Nth Term of Product Sequence",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1",
-  "date": "2026-12-24",
+  "url": "https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1",
+  "date": "2026-12-25",
   "tags": [
-    "sliding-window",
+    "Dynamic Programming",
     "Deque",
+    "Modular Arithmetic",
+    "sliding-window",
     "Arrays"
   ],
-  "syncedAt": "2026-12-24 11:44 UTC"
+  "syncedAt": "2026-12-24 18:58 UTC"
 }

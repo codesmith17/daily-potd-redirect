@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#27",
-  "title": "3 Sum",
-  "slug": "3-sum",
+  "id": "#712",
+  "title": "Merge Intervals",
+  "slug": "merge-intervals",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/3-sum",
-  "date": "2026-12-24",
+  "url": "https://takeuforward.org/practice/dsa/merge-intervals",
+  "date": "2026-12-25",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-24 11:44 UTC"
+  "syncedAt": "2026-12-24 18:58 UTC"
 }
