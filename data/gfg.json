@@ -1,18 +1,17 @@
 {
   "platform": "gfg",
-  "id": "2282",
-  "title": "Nth Term of Product Sequence",
+  "id": "2283",
+  "title": "Minimum Deques to Sort Array",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1",
-  "date": "2026-12-25",
+  "url": "https://www.geeksforgeeks.org/problems/minimum-deques-to-sort-an-array/1",
+  "date": "2026-12-26",
   "tags": [
-    "Dynamic Programming",
+    "Sorting",
+    "Greedy",
     "Deque",
-    "Modular Arithmetic",
-    "sliding-window",
     "Arrays"
   ],
-  "syncedAt": "2026-12-25 14:55 UTC"
+  "syncedAt": "2026-12-25 20:41 UTC"
 }

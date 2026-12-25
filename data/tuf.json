@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#712",
-  "title": "Merge Intervals",
-  "slug": "merge-intervals",
+  "id": "#546",
+  "title": "Insert Interval",
+  "slug": "insert-interval",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/merge-intervals",
-  "date": "2026-12-25",
+  "url": "https://takeuforward.org/practice/dsa/insert-interval",
+  "date": "2026-12-26",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-25 14:55 UTC"
+  "syncedAt": "2026-12-25 20:41 UTC"
 }
