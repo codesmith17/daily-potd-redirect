@@ -1,17 +1,17 @@
 {
   "platform": "gfg",
-  "id": "2283",
-  "title": "Minimum Deques to Sort Array",
+  "id": "2284",
+  "title": "Lexicographically Largest Bitonic Sequence",
   "slug": "1",
-  "difficulty": "Medium",
-  "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/minimum-deques-to-sort-an-array/1",
-  "date": "2026-12-26",
+  "difficulty": "Easy",
+  "difficultyClass": "easy",
+  "url": "https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1",
+  "date": "2026-12-27",
   "tags": [
-    "Sorting",
     "Greedy",
-    "Deque",
-    "Arrays"
+    "Mathematics",
+    "Arrays",
+    "Algorithms"
   ],
-  "syncedAt": "2026-12-26 15:46 UTC"
+  "syncedAt": "2026-12-26 20:12 UTC"
 }
