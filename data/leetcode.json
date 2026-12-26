@@ -1,17 +1,17 @@
 {
   "platform": "leetcode",
-  "id": "672",
-  "title": "Bulb Switcher II",
-  "slug": "bulb-switcher-ii",
-  "difficulty": "Medium",
-  "difficultyClass": "medium",
-  "url": "https://leetcode.com/problems/bulb-switcher-ii/",
-  "date": "2026-12-25",
+  "id": "3842",
+  "title": "Toggle Light Bulbs",
+  "slug": "toggle-light-bulbs",
+  "difficulty": "Easy",
+  "difficultyClass": "easy",
+  "url": "https://leetcode.com/problems/toggle-light-bulbs/",
+  "date": "2026-12-26",
   "tags": [
-    "Math",
-    "Bit Manipulation",
-    "Depth-First Search",
-    "Breadth-First Search"
+    "Array",
+    "Hash Table",
+    "Sorting",
+    "Simulation"
   ],
-  "syncedAt": "2026-12-25 23:22 UTC"
+  "syncedAt": "2026-12-26 01:23 UTC"
 }
