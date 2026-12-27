@@ -1,17 +1,15 @@
 {
   "platform": "gfg",
-  "id": "2284",
-  "title": "Lexicographically Largest Bitonic Sequence",
+  "id": "2285",
+  "title": "Sum of Subarray Ranges",
   "slug": "1",
-  "difficulty": "Easy",
-  "difficultyClass": "easy",
-  "url": "https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1",
-  "date": "2026-12-27",
+  "difficulty": "Medium",
+  "difficultyClass": "medium",
+  "url": "https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges--102202/1",
+  "date": "2026-12-28",
   "tags": [
-    "Greedy",
-    "Mathematics",
-    "Arrays",
-    "Algorithms"
+    "Stack",
+    "Arrays"
   ],
-  "syncedAt": "2026-12-27 13:40 UTC"
+  "syncedAt": "2026-12-27 18:58 UTC"
 }
