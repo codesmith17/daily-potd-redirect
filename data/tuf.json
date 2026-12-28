@@ -1,15 +1,15 @@
 {
   "platform": "tuf",
-  "id": "#1018",
-  "title": "Top K Frequent Elements",
-  "slug": "top-k-frequent-elements",
+  "id": "#559",
+  "title": " Group Words by Anagrams",
+  "slug": "group-words-by-anagrams",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/top-k-frequent-elements",
-  "date": "2026-12-28",
+  "url": "https://takeuforward.org/practice/dsa/group-words-by-anagrams",
+  "date": "2026-12-29",
   "tags": [
     "DSA",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-28 11:56 UTC"
+  "syncedAt": "2026-12-28 22:45 UTC"
 }
