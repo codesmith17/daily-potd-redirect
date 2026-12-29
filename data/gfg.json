@@ -1,12 +1,14 @@
 {
   "platform": "gfg",
-  "id": "2286",
-  "title": "Minimum Subsets with Distinct",
+  "id": "2295",
+  "title": "Bridge and Torch",
   "slug": "1",
-  "difficulty": "Easy",
-  "difficultyClass": "easy",
-  "url": "https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1",
-  "date": "2026-12-29",
-  "tags": [],
-  "syncedAt": "2026-12-29 13:44 UTC"
+  "difficulty": "Medium",
+  "difficultyClass": "medium",
+  "url": "https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1",
+  "date": "2026-12-30",
+  "tags": [
+    "Dynamic Programming"
+  ],
+  "syncedAt": "2026-12-29 21:22 UTC"
 }

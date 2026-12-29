@@ -1,15 +1,16 @@
 {
   "platform": "tuf",
-  "id": "#559",
-  "title": " Group Words by Anagrams",
-  "slug": "group-words-by-anagrams",
+  "id": "#561",
+  "title": "Count subarrays with given sum",
+  "slug": "count-subarrays-with-given-sum",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/group-words-by-anagrams",
-  "date": "2026-12-29",
+  "url": "https://takeuforward.org/practice/dsa/count-subarrays-with-given-sum",
+  "date": "2026-12-30",
   "tags": [
     "DSA",
+    "Array",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-29 13:44 UTC"
+  "syncedAt": "2026-12-29 21:22 UTC"
 }
