@@ -1,16 +1,16 @@
 {
   "platform": "tuf",
-  "id": "#561",
-  "title": "Count subarrays with given sum",
-  "slug": "count-subarrays-with-given-sum",
+  "id": "#923",
+  "title": "Binary Subarrays With Sum",
+  "slug": "binary-subarrays-with-sum",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/count-subarrays-with-given-sum",
-  "date": "2026-12-30",
+  "url": "https://takeuforward.org/practice/dsa/binary-subarrays-with-sum",
+  "date": "2026-12-31",
   "tags": [
     "DSA",
     "Array",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-30 17:49 UTC"
+  "syncedAt": "2026-12-30 23:48 UTC"
 }

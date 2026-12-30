@@ -1,14 +1,16 @@
 {
   "platform": "gfg",
-  "id": "2295",
-  "title": "Bridge and Torch",
+  "id": "2296",
+  "title": "Initial Arrangement of Cards",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1",
-  "date": "2026-12-30",
+  "url": "https://www.geeksforgeeks.org/problems/card-rotation5834/1",
+  "date": "2026-12-31",
   "tags": [
-    "Dynamic Programming"
+    "permutation",
+    "Combinatorial",
+    "Queue"
   ],
-  "syncedAt": "2026-12-30 17:49 UTC"
+  "syncedAt": "2026-12-30 23:48 UTC"
 }
