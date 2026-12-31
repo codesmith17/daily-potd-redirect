@@ -1,16 +1,16 @@
 {
   "platform": "tuf",
-  "id": "#923",
-  "title": "Binary Subarrays With Sum",
-  "slug": "binary-subarrays-with-sum",
+  "id": "#279",
+  "title": "Distinct Numbers in Each Subarray",
+  "slug": "distinct-numbers-in-each-subarray",
   "difficulty": "Core",
   "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/binary-subarrays-with-sum",
-  "date": "2026-12-31",
+  "url": "https://takeuforward.org/practice/dsa/distinct-numbers-in-each-subarray",
+  "date": "2027-01-01",
   "tags": [
     "DSA",
     "Array",
     "TUF+ POTD"
   ],
-  "syncedAt": "2026-12-31 15:29 UTC"
+  "syncedAt": "2026-12-31 21:59 UTC"
 }

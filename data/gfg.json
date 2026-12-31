@@ -1,16 +1,16 @@
 {
   "platform": "gfg",
-  "id": "2296",
-  "title": "Initial Arrangement of Cards",
+  "id": "2292",
+  "title": "Split into Sorted Subsequences",
   "slug": "1",
   "difficulty": "Medium",
   "difficultyClass": "medium",
-  "url": "https://www.geeksforgeeks.org/problems/card-rotation5834/1",
-  "date": "2026-12-31",
+  "url": "https://www.geeksforgeeks.org/problems/split-into-subsequences/1",
+  "date": "2027-01-01",
   "tags": [
-    "permutation",
-    "Combinatorial",
-    "Queue"
+    "Set",
+    "Dynamic Programming",
+    "Greedy"
   ],
-  "syncedAt": "2026-12-31 15:29 UTC"
+  "syncedAt": "2026-12-31 21:59 UTC"
 }
