@@ -1,16 +1,16 @@
 {
   "platform": "tuf",
-  "id": "#279",
-  "title": "Distinct Numbers in Each Subarray",
-  "slug": "distinct-numbers-in-each-subarray",
-  "difficulty": "Core",
-  "difficultyClass": "medium",
-  "url": "https://takeuforward.org/practice/dsa/distinct-numbers-in-each-subarray",
-  "date": "2027-01-01",
+  "id": "#924",
+  "title": "Count number of Nice subarrays",
+  "slug": "count-number-of-nice-subarrays",
+  "difficulty": "Pro",
+  "difficultyClass": "hard",
+  "url": "https://takeuforward.org/practice/dsa/count-number-of-nice-subarrays",
+  "date": "2027-01-02",
   "tags": [
     "DSA",
     "Array",
     "TUF+ POTD"
   ],
-  "syncedAt": "2027-01-01 11:28 UTC"
+  "syncedAt": "2027-01-01 20:07 UTC"
 }
